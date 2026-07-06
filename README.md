@@ -185,7 +185,7 @@ The application can generate a downloadable report containing:
 
 GitHub: https://github.com/NarasimhaMurthy1107
 
-LinkedIn: *(Add your LinkedIn profile link here)*
+
 
 ---
 
